@@ -580,6 +580,12 @@ projects:
   license: GPL-3.0 license
   homepage: https://www.air4.science/map
   description: Interactive mindmap of the AI4Science research field, including atomistic machine learning, including papers, packages, learning resources.
+- name: AI Science Tracker
+  resource: true
+  category: community
+  license: CC-BY-4.0
+  homepage: https://aisciencetracker.org/profiles/field-materials.html
+  description: Open catalog of AI-enabled scientific results, including materials and chemistry, each with source paper, date and evidence level (CSV/JSON/API).
 - name: ASE ecosystem
   resource: true
   category: community
